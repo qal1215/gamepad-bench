@@ -9,6 +9,12 @@
   <a href="https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API">Gamepad API</a>.
 </p>
 
+<p align="center">
+  <a href="https://gamepad-bench.qal.vn"><strong>Try it live →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/qal1215/gamepad-bench">GitHub</a>
+</p>
+
 ## What it does
 
 Plug in a controller (Xbox, PlayStation, or anything the browser recognizes
